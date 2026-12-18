@@ -7,7 +7,7 @@ Quando liguei meu Dynavision pela primeira vez e iniciei o clássico Castlevania
 
 Posteriormente, ganhei um computador e essa magia bateu novamente quando iniciei DOOM, meu primeiro FPS, e foi ali que pensei 'É isso, vou entender como isso funciona.'
 
-Hoje em dia ainda gosto de revirar uns códigos pra entender seu funcionamento, gosto de editar uns videos para meu canal do [Youtube](https://www.youtube.com/@AbKunGames/), escrever análises em meu [Curador da Steam](https://store.steampowered.com/curator/39939770-AbKun/) e pegar conquistas em [jogos antigos](https://retroachievements.org/user/AbKun) e [modernos]([https://completionist.me/steam/profile/76561198034776999](https://www.exophase.com/user/AbKun/)).
+Hoje em dia ainda gosto de revirar uns códigos pra entender seu funcionamento, gosto de editar uns videos para meu canal do [Youtube](https://www.youtube.com/@AbKunGames/), escrever análises em meu [Curador da Steam](https://store.steampowered.com/curator/39939770-AbKun/) e pegar conquistas em [jogos antigos](https://retroachievements.org/user/AbKun) e [modernos](https://www.exophase.com/user/AbKun/).
 
 Meu GitHub ainda está parado, mas vou tentar movimentar mais.
 
